@@ -1,0 +1,23 @@
+{
+  "name": "صالون وردة — Salon Warda",
+  "short_name": "صالون وردة",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#8F1D4C",
+  "background_color": "#FDF8FA",
+  "description": "حجز مواعيد التجميل والحلاقة في صالون وردة — Salon Warda",
+  "icons": [
+    {
+      "src": "/logo.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "/logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
